@@ -1,5 +1,3 @@
-# Set up the Graphical Budgeting Backend with Realm CLI
-
 :warning: It is assumed that you have already created an Atlas account and a cluster before.
 
 ## 1. Install the Realm CLI
