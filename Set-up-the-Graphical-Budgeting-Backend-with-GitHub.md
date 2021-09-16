@@ -63,7 +63,7 @@ Realm App Configuration is provided by Graphical Budgeting, but realm_config.jso
 >.gitattributes<br>
 >.gitignore<br>
 
-![](https://graphicalbudgeting.github.io/backend-config-github-doc//resources/ignoredfiles.png)
+![](https://github.com/graphicalbudgeting/backend-config-github-doc/blob/1614002e6508c3adfcce46a107094098efb4339c/resources/ignoredfiles.png)
 
 ## 9. Download Application Configuration For Graphical Budgeting
 
